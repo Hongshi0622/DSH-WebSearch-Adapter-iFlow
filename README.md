@@ -1,5 +1,7 @@
 # DSH WebSearch Adapter-iFlow
 
+## 本仓库为实验性项目，当前内容已过时，请前往功能更加丰富的 [DSH WebService Adapter](https://github.com/Hongshi0622/DSH-WebService-Adapter)
+
 一个 [DeepSeek Harness (DSH)](https://github.com/deepseek-ai/deepseek-harness) 网页搜索适配器，通过 [iFlow 心流开放平台网页搜索 API](https://platform.iflow.cn/docs/web-search) 为 DSH 提供联网搜索能力。
 
 ## 功能
