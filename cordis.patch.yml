@@ -1,0 +1,4 @@
+- insert:
+    - id: iflow-web-search
+      name: '@local/dsh-iflow-web-search'
+      config: {}
